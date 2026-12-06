@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="MDA — Milagres Developer Association" width="100%">
+<img src="https://raw.githubusercontent.com/milagres-developer-association/.github/main/profile/assets/banner.png" alt="MDA — Milagres Developer Association" width="100%">
 
 ### Milagres Developer Association
 
