@@ -2,8 +2,7 @@
 
 ### Milagres Developer Association
 
-A student developer community. We build things together, in the open —
-projects, workshops, and the occasional late-night debugging session.
+**Stella Duce** — led by the star.
 
 ---
 
